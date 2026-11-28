@@ -14,6 +14,10 @@
 
 //fenzhi5 
  
+ //·ÖÖ§ 4 
+ 
+ //stash  new 
+  
 #include<stdio.h>
 #include<stdlib.h>
 #include<conio.h>
