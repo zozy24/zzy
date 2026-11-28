@@ -18,6 +18,7 @@
  
  //stash  new 
   
+  //·ÖÖ§6 
 #include<stdio.h>
 #include<stdlib.h>
 #include<conio.h>
