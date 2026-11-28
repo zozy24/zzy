@@ -9,6 +9,8 @@
 //fenzhi2 2
 
 //fenzhi3 1 
+
+//fenzhi3 2 
  
 #include<stdio.h>
 #include<stdlib.h>
