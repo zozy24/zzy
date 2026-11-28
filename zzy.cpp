@@ -6,7 +6,9 @@
 
 //fenzhi2 1
 
-//fenzhi2 2 
+//fenzhi2 2
+
+//fenzhi3 1 
  
 #include<stdio.h>
 #include<stdlib.h>
