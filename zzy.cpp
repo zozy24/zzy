@@ -3,6 +3,9 @@
 //456789
 
 //123789
+
+//fenzhi2 1
+ 
 #include<stdio.h>
 #include<stdlib.h>
 #include<conio.h>
