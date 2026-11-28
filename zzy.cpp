@@ -18,7 +18,9 @@
  
  //stash  new 
   
-  //分支6 
+  //分支6 new 
+  
+  //分支66 
 #include<stdio.h>
 #include<stdlib.h>
 #include<conio.h>
