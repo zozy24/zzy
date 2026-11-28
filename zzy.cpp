@@ -5,6 +5,8 @@
 //123789
 
 //fenzhi2 1
+
+//fenzhi2 2 
  
 #include<stdio.h>
 #include<stdlib.h>
